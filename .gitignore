@@ -1,0 +1,17 @@
+# Dependências e builds
+node_modules/
+dist/
+coverage/
+
+# Credenciais: nunca versionar
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Temporários e logs
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
